@@ -1,0 +1,76 @@
+h1{
+    margin-left: 20px;
+    font-size: 50px;
+    color: maroon;
+    padding: 20px;
+}
+
+h2{
+    margin-left: 40px;
+    font-size: 40px;
+    color: rgb(224, 44, 74);
+    padding: 20px;
+}
+
+table{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 170px;
+}
+
+th{
+    font-size: 22px;
+    padding: 15px;
+}
+
+td{
+    text-align: center;
+    padding: 10px;
+}
+
+table, th, td {
+  border: 3px solid maroon;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: maroon;
+  font-size: 22px;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: pink;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+ul li a:hover{
+    background-color: red;
+}
+
+aside{
+    float: right;
+}
+
+div img {
+position: absolute;
+top: 20px;
+width: 200px;
+margin-bottom: 20px;}
+}
+
+
+picture :hover{
+    opacity: 0.7;
+}
+
+.pie-chart li::after {
+  content: attr(data-percentage) "%";
+}
