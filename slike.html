@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="galerija izvođača">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style_slike.css">
+    <title>Galerija</title>
+</head>
+<body>
+
+    <header>
+        <h1>Galerija izvođača</h1>
+    </header>
+
+    <nav aria-label="Primarna navigacija">
+        <ul class="nav-lista">
+            <li><a href="index.html">Početna</a></li>
+            <li><a href="grafikon.html">Grafikoni</a></li>
+            <li><a href="slike.html">Galerija</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="galerija">
+            <h2>Izvođači</h2>
+
+            <!-- Klik vodi na lightbox -->
+            <figure class="galerija-slika">
+                <a href="#slika1">
+                    <img src="slika3.png" alt="Franz Ferdinand" loading="lazy">
+                </a>
+                <figcaption>Franz Ferdinand</figcaption>
+            </figure>
+
+            <figure class="galerija-slika">
+                <a href="#slika2">
+                    <img src="slika4.jfif" alt="Nirvana" loading="lazy">
+                </a>
+                <figcaption>Nirvana</figcaption>
+            </figure>
+
+            <figure class="galerija-slika">
+                <a href="#slika3">
+                    <img src="slika5.webp" alt="Metallica" loading="lazy">
+                </a>
+                <figcaption>Metallica</figcaption>
+            </figure>
+        </section>
+
+        <!-- :target u CSS-u prikazuje veliku sliku kad se klikne thumbnail -->
+        <div id="slika1" class="lightbox">
+            <a href="#" class="zatvori">Close</a>
+            <img src="slika3.png" alt="Franz Ferdinand velika slika">
+        </div>
+
+        <div id="slika2" class="lightbox">
+            <a href="#" class="zatvori">Close</a>
+            <img src="slika4.jfif" alt="Nirvana velika slika">
+        </div>
+
+        <div id="slika3" class="lightbox">
+            <a href="#" class="zatvori">Close</a>
+            <img src="slika5.webp" alt="Metallica velika slika">
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025. Web programiranje</p>
+    </footer>
+
+</body>
+</html>
